@@ -123,17 +123,20 @@ A collection of LeetCode questions
 | ------- |
 | [0200-number-of-islands](https://github.com/utkmiz13/DSA/tree/master/0200-number-of-islands) |
 | [1267-count-servers-that-communicate](https://github.com/utkmiz13/DSA/tree/master/1267-count-servers-that-communicate) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/utkmiz13/DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/utkmiz13/DSA/tree/master/0200-number-of-islands) |
 | [1267-count-servers-that-communicate](https://github.com/utkmiz13/DSA/tree/master/1267-count-servers-that-communicate) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/utkmiz13/DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/utkmiz13/DSA/tree/master/0200-number-of-islands) |
 | [1267-count-servers-that-communicate](https://github.com/utkmiz13/DSA/tree/master/1267-count-servers-that-communicate) |
 | [2076-process-restricted-friend-requests](https://github.com/utkmiz13/DSA/tree/master/2076-process-restricted-friend-requests) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/utkmiz13/DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Matrix
 |  |
 | ------- |
@@ -251,4 +254,5 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/utkmiz13/DSA/tree/master/2076-process-restricted-friend-requests) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/utkmiz13/DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 <!---LeetCode Topics End-->
