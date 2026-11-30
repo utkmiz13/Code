@@ -93,6 +93,7 @@ A collection of LeetCode questions
 | [0001-two-sum](https://github.com/utkmiz13/DSA/tree/master/0001-two-sum) |
 | [0187-repeated-dna-sequences](https://github.com/utkmiz13/DSA/tree/master/0187-repeated-dna-sequences) |
 | [0264-ugly-number-ii](https://github.com/utkmiz13/DSA/tree/master/0264-ugly-number-ii) |
+| [0355-design-twitter](https://github.com/utkmiz13/DSA/tree/master/0355-design-twitter) |
 | [1357-apply-discount-every-n-orders](https://github.com/utkmiz13/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/utkmiz13/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3934-smallest-unique-subarray](https://github.com/utkmiz13/DSA/tree/master/3934-smallest-unique-subarray) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/utkmiz13/DSA/tree/master/0264-ugly-number-ii) |
+| [0355-design-twitter](https://github.com/utkmiz13/DSA/tree/master/0355-design-twitter) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/utkmiz13/DSA/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/utkmiz13/DSA/tree/master/1882-process-tasks-using-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/utkmiz13/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -243,6 +245,7 @@ A collection of LeetCode questions
 ## Design
 |  |
 | ------- |
+| [0355-design-twitter](https://github.com/utkmiz13/DSA/tree/master/0355-design-twitter) |
 | [1352-product-of-the-last-k-numbers](https://github.com/utkmiz13/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/utkmiz13/DSA/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
@@ -258,4 +261,8 @@ A collection of LeetCode questions
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/utkmiz13/DSA/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/utkmiz13/DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
+## Linked List
+|  |
+| ------- |
+| [0355-design-twitter](https://github.com/utkmiz13/DSA/tree/master/0355-design-twitter) |
 <!---LeetCode Topics End-->
