@@ -17,6 +17,7 @@ A collection of LeetCode questions
 | [0500-keyboard-row](https://github.com/utkmiz13/DSA/tree/master/0500-keyboard-row) |
 | [0598-range-addition-ii](https://github.com/utkmiz13/DSA/tree/master/0598-range-addition-ii) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/utkmiz13/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [1202-smallest-string-with-swaps](https://github.com/utkmiz13/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/utkmiz13/DSA/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/utkmiz13/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/utkmiz13/DSA/tree/master/1357-apply-discount-every-n-orders) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions
 | ------- |
 | [0368-largest-divisible-subset](https://github.com/utkmiz13/DSA/tree/master/0368-largest-divisible-subset) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/utkmiz13/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/utkmiz13/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/utkmiz13/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/utkmiz13/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/utkmiz13/DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -98,6 +100,7 @@ A collection of LeetCode questions
 | [0264-ugly-number-ii](https://github.com/utkmiz13/DSA/tree/master/0264-ugly-number-ii) |
 | [0355-design-twitter](https://github.com/utkmiz13/DSA/tree/master/0355-design-twitter) |
 | [0500-keyboard-row](https://github.com/utkmiz13/DSA/tree/master/0500-keyboard-row) |
+| [1202-smallest-string-with-swaps](https://github.com/utkmiz13/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/utkmiz13/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/utkmiz13/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3934-smallest-unique-subarray](https://github.com/utkmiz13/DSA/tree/master/3934-smallest-unique-subarray) |
@@ -132,18 +135,21 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/utkmiz13/DSA/tree/master/0200-number-of-islands) |
+| [1202-smallest-string-with-swaps](https://github.com/utkmiz13/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/utkmiz13/DSA/tree/master/1267-count-servers-that-communicate) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/utkmiz13/DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/utkmiz13/DSA/tree/master/0200-number-of-islands) |
+| [1202-smallest-string-with-swaps](https://github.com/utkmiz13/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/utkmiz13/DSA/tree/master/1267-count-servers-that-communicate) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/utkmiz13/DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/utkmiz13/DSA/tree/master/0200-number-of-islands) |
+| [1202-smallest-string-with-swaps](https://github.com/utkmiz13/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/utkmiz13/DSA/tree/master/1267-count-servers-that-communicate) |
 | [2076-process-restricted-friend-requests](https://github.com/utkmiz13/DSA/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/utkmiz13/DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -184,6 +190,7 @@ A collection of LeetCode questions
 | [0273-integer-to-english-words](https://github.com/utkmiz13/DSA/tree/master/0273-integer-to-english-words) |
 | [0282-expression-add-operators](https://github.com/utkmiz13/DSA/tree/master/0282-expression-add-operators) |
 | [0500-keyboard-row](https://github.com/utkmiz13/DSA/tree/master/0500-keyboard-row) |
+| [1202-smallest-string-with-swaps](https://github.com/utkmiz13/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/utkmiz13/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/utkmiz13/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/utkmiz13/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
