@@ -124,6 +124,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/utkmiz13/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/utkmiz13/DSA/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/utkmiz13/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/utkmiz13/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0400-nth-digit](https://github.com/utkmiz13/DSA/tree/master/0400-nth-digit) |
@@ -314,4 +315,8 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/utkmiz13/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/utkmiz13/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
