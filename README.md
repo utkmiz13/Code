@@ -47,6 +47,7 @@ A collection of LeetCode questions
 | [0287-find-the-duplicate-number](https://github.com/utkmiz13/DSA/tree/master/0287-find-the-duplicate-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/utkmiz13/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/utkmiz13/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3983-subsequence-after-one-replacement](https://github.com/utkmiz13/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -212,6 +213,7 @@ A collection of LeetCode questions
 | [2301-match-substring-after-replacement](https://github.com/utkmiz13/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/utkmiz13/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/utkmiz13/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3983-subsequence-after-one-replacement](https://github.com/utkmiz13/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
