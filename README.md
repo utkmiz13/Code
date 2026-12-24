@@ -93,6 +93,7 @@ A collection of LeetCode questions
 | [0264-ugly-number-ii](https://github.com/utkmiz13/DSA/tree/master/0264-ugly-number-ii) |
 | [0273-integer-to-english-words](https://github.com/utkmiz13/DSA/tree/master/0273-integer-to-english-words) |
 | [0282-expression-add-operators](https://github.com/utkmiz13/DSA/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/utkmiz13/DSA/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/utkmiz13/DSA/tree/master/0368-largest-divisible-subset) |
 | [0400-nth-digit](https://github.com/utkmiz13/DSA/tree/master/0400-nth-digit) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/utkmiz13/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -393,4 +394,8 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/utkmiz13/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/utkmiz13/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
