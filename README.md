@@ -18,6 +18,7 @@ A collection of LeetCode questions
 | [0500-keyboard-row](https://github.com/utkmiz13/DSA/tree/master/0500-keyboard-row) |
 | [0598-range-addition-ii](https://github.com/utkmiz13/DSA/tree/master/0598-range-addition-ii) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/utkmiz13/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0748-shortest-completing-word](https://github.com/utkmiz13/DSA/tree/master/0748-shortest-completing-word) |
 | [1202-smallest-string-with-swaps](https://github.com/utkmiz13/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/utkmiz13/DSA/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/utkmiz13/DSA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions
 | [0355-design-twitter](https://github.com/utkmiz13/DSA/tree/master/0355-design-twitter) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/utkmiz13/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0500-keyboard-row](https://github.com/utkmiz13/DSA/tree/master/0500-keyboard-row) |
+| [0748-shortest-completing-word](https://github.com/utkmiz13/DSA/tree/master/0748-shortest-completing-word) |
 | [1202-smallest-string-with-swaps](https://github.com/utkmiz13/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/utkmiz13/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [2262-total-appeal-of-a-string](https://github.com/utkmiz13/DSA/tree/master/2262-total-appeal-of-a-string) |
@@ -241,6 +243,7 @@ A collection of LeetCode questions
 | [0273-integer-to-english-words](https://github.com/utkmiz13/DSA/tree/master/0273-integer-to-english-words) |
 | [0282-expression-add-operators](https://github.com/utkmiz13/DSA/tree/master/0282-expression-add-operators) |
 | [0500-keyboard-row](https://github.com/utkmiz13/DSA/tree/master/0500-keyboard-row) |
+| [0748-shortest-completing-word](https://github.com/utkmiz13/DSA/tree/master/0748-shortest-completing-word) |
 | [1202-smallest-string-with-swaps](https://github.com/utkmiz13/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/utkmiz13/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/utkmiz13/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
