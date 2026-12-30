@@ -17,6 +17,7 @@ A collection of LeetCode questions
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/utkmiz13/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0500-keyboard-row](https://github.com/utkmiz13/DSA/tree/master/0500-keyboard-row) |
 | [0598-range-addition-ii](https://github.com/utkmiz13/DSA/tree/master/0598-range-addition-ii) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/utkmiz13/DSA/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/utkmiz13/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0748-shortest-completing-word](https://github.com/utkmiz13/DSA/tree/master/0748-shortest-completing-word) |
 | [1202-smallest-string-with-swaps](https://github.com/utkmiz13/DSA/tree/master/1202-smallest-string-with-swaps) |
