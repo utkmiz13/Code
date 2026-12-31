@@ -18,6 +18,7 @@ A collection of LeetCode questions
 | [0500-keyboard-row](https://github.com/utkmiz13/DSA/tree/master/0500-keyboard-row) |
 | [0598-range-addition-ii](https://github.com/utkmiz13/DSA/tree/master/0598-range-addition-ii) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/utkmiz13/DSA/tree/master/0674-longest-continuous-increasing-subsequence) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/utkmiz13/DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/utkmiz13/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0748-shortest-completing-word](https://github.com/utkmiz13/DSA/tree/master/0748-shortest-completing-word) |
 | [1202-smallest-string-with-swaps](https://github.com/utkmiz13/DSA/tree/master/1202-smallest-string-with-swaps) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions
 | [0264-ugly-number-ii](https://github.com/utkmiz13/DSA/tree/master/0264-ugly-number-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/utkmiz13/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0368-largest-divisible-subset](https://github.com/utkmiz13/DSA/tree/master/0368-largest-divisible-subset) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/utkmiz13/DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/utkmiz13/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/utkmiz13/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/utkmiz13/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -291,6 +293,7 @@ A collection of LeetCode questions
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/utkmiz13/DSA/tree/master/0187-repeated-dna-sequences) |
 | [0287-find-the-duplicate-number](https://github.com/utkmiz13/DSA/tree/master/0287-find-the-duplicate-number) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/utkmiz13/DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/utkmiz13/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Rolling Hash
 |  |
@@ -314,6 +317,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0282-expression-add-operators](https://github.com/utkmiz13/DSA/tree/master/0282-expression-add-operators) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/utkmiz13/DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -421,5 +425,10 @@ A collection of LeetCode questions
 ## Bitmask
 |  |
 | ------- |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/utkmiz13/DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/utkmiz13/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Memoization
+|  |
+| ------- |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/utkmiz13/DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 <!---LeetCode Topics End-->
