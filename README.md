@@ -16,6 +16,7 @@ A collection of LeetCode questions
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/utkmiz13/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/utkmiz13/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0500-keyboard-row](https://github.com/utkmiz13/DSA/tree/master/0500-keyboard-row) |
+| [0594-longest-harmonious-subsequence](https://github.com/utkmiz13/DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [0598-range-addition-ii](https://github.com/utkmiz13/DSA/tree/master/0598-range-addition-ii) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/utkmiz13/DSA/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/utkmiz13/DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions
 | ------- |
 | [0368-largest-divisible-subset](https://github.com/utkmiz13/DSA/tree/master/0368-largest-divisible-subset) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/utkmiz13/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0594-longest-harmonious-subsequence](https://github.com/utkmiz13/DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [1202-smallest-string-with-swaps](https://github.com/utkmiz13/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/utkmiz13/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/utkmiz13/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -137,6 +139,7 @@ A collection of LeetCode questions
 | [0355-design-twitter](https://github.com/utkmiz13/DSA/tree/master/0355-design-twitter) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/utkmiz13/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0500-keyboard-row](https://github.com/utkmiz13/DSA/tree/master/0500-keyboard-row) |
+| [0594-longest-harmonious-subsequence](https://github.com/utkmiz13/DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [0748-shortest-completing-word](https://github.com/utkmiz13/DSA/tree/master/0748-shortest-completing-word) |
 | [1202-smallest-string-with-swaps](https://github.com/utkmiz13/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/utkmiz13/DSA/tree/master/1357-apply-discount-every-n-orders) |
@@ -152,6 +155,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/utkmiz13/DSA/tree/master/0187-repeated-dna-sequences) |
+| [0594-longest-harmonious-subsequence](https://github.com/utkmiz13/DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [3364-minimum-positive-sum-subarray](https://github.com/utkmiz13/DSA/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/utkmiz13/DSA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/utkmiz13/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -213,6 +217,7 @@ A collection of LeetCode questions
 ## Counting
 |  |
 | ------- |
+| [0594-longest-harmonious-subsequence](https://github.com/utkmiz13/DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [1267-count-servers-that-communicate](https://github.com/utkmiz13/DSA/tree/master/1267-count-servers-that-communicate) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/utkmiz13/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/utkmiz13/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
