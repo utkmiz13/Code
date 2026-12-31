@@ -431,4 +431,16 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/utkmiz13/DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
+## Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/utkmiz13/DSA/tree/master/0700-search-in-a-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/utkmiz13/DSA/tree/master/0700-search-in-a-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/utkmiz13/DSA/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
