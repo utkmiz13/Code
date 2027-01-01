@@ -135,6 +135,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/utkmiz13/DSA/tree/master/0001-two-sum) |
+| [0146-lru-cache](https://github.com/utkmiz13/DSA/tree/master/0146-lru-cache) |
 | [0187-repeated-dna-sequences](https://github.com/utkmiz13/DSA/tree/master/0187-repeated-dna-sequences) |
 | [0264-ugly-number-ii](https://github.com/utkmiz13/DSA/tree/master/0264-ugly-number-ii) |
 | [0355-design-twitter](https://github.com/utkmiz13/DSA/tree/master/0355-design-twitter) |
@@ -340,6 +341,7 @@ A collection of LeetCode questions
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/utkmiz13/DSA/tree/master/0146-lru-cache) |
 | [0355-design-twitter](https://github.com/utkmiz13/DSA/tree/master/0355-design-twitter) |
 | [1352-product-of-the-last-k-numbers](https://github.com/utkmiz13/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/utkmiz13/DSA/tree/master/1357-apply-discount-every-n-orders) |
@@ -363,6 +365,7 @@ A collection of LeetCode questions
 ## Linked List
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/utkmiz13/DSA/tree/master/0146-lru-cache) |
 | [0355-design-twitter](https://github.com/utkmiz13/DSA/tree/master/0355-design-twitter) |
 ## Combinatorics
 |  |
@@ -452,4 +455,8 @@ A collection of LeetCode questions
 | ------- |
 | [0145-binary-tree-postorder-traversal](https://github.com/utkmiz13/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/utkmiz13/DSA/tree/master/0700-search-in-a-binary-search-tree) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/utkmiz13/DSA/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
