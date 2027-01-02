@@ -113,6 +113,7 @@ A collection of LeetCode questions
 | [1201-ugly-number-iii](https://github.com/utkmiz13/DSA/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/utkmiz13/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/utkmiz13/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [3345-smallest-divisible-digit-product-i](https://github.com/utkmiz13/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/utkmiz13/DSA/tree/master/3360-stone-removal-game) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/utkmiz13/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/utkmiz13/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -425,6 +426,7 @@ A collection of LeetCode questions
 ## Enumeration
 |  |
 | ------- |
+| [3345-smallest-divisible-digit-product-i](https://github.com/utkmiz13/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/utkmiz13/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Li Chao Tree
 |  |
