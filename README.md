@@ -64,6 +64,7 @@ A collection of LeetCode questions
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/utkmiz13/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/utkmiz13/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/utkmiz13/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/utkmiz13/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3983-subsequence-after-one-replacement](https://github.com/utkmiz13/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -79,6 +80,7 @@ A collection of LeetCode questions
 | [2262-total-appeal-of-a-string](https://github.com/utkmiz13/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/utkmiz13/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/utkmiz13/DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/utkmiz13/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/utkmiz13/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/utkmiz13/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/utkmiz13/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
@@ -247,6 +249,7 @@ A collection of LeetCode questions
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/utkmiz13/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/utkmiz13/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/utkmiz13/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/utkmiz13/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/utkmiz13/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/utkmiz13/DSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -272,6 +275,7 @@ A collection of LeetCode questions
 | [2301-match-substring-after-replacement](https://github.com/utkmiz13/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/utkmiz13/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/utkmiz13/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/utkmiz13/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/utkmiz13/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/utkmiz13/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Recursion
